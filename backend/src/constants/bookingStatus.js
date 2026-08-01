@@ -1,0 +1,13 @@
+const BOOKING_STATUS = {
+  PENDING: 'pending',
+  APPROVED: 'approved',
+  REJECTED: 'rejected',
+  CANCELLED: 'cancelled',
+};
+
+const ACTIVE_BOOKING_STATUSES = [
+  BOOKING_STATUS.PENDING,
+  BOOKING_STATUS.APPROVED,
+];
+
+module.exports = { BOOKING_STATUS, ACTIVE_BOOKING_STATUSES };
